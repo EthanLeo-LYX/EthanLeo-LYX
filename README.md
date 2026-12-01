@@ -13,10 +13,11 @@
    
 ### 👋🏻 Intro
 
-I am Yuxuan Liu (刘宇轩)! I am currently a second year Ph.D. student at [Gaoling School of Artificial Intelligence (GSAI)](http://ai.ruc.edu.cn/) in Renmin University of China (RUC), supervised by [Prof. Rui Yan](https://scholar.google.com/citations?user=eLw6g-UAAAAJ) and [Prof. Ji-Rong Wen](https://scholar.google.com/citations?user=tbxCHJgAAAAJ).
+I am Yuxuan Liu (刘宇轩)! I am currently a third year Ph.D. student at [Gaoling School of Artificial Intelligence (GSAI)](http://ai.ruc.edu.cn/) in Renmin University of China (RUC), supervised by [Prof. Rui Yan](https://scholar.google.com/citations?user=eLw6g-UAAAAJ) and [Prof. Ji-Rong Wen](https://scholar.google.com/citations?user=tbxCHJgAAAAJ).
 
 
 ### 🔥 News
+- *2026.12*: &nbsp;🎊🎊 One paper was accepted by **AAAI 2027**. Congratulations!
 - *2026.11*: &nbsp;🎉🎉 **[Hy4](https://hunyuan.tencent.com/research/hy4) is released now!** First step for computer use. ALEv1.1@41.0 and OSWorldv2.1@78.9!
 - *2026.09*: &nbsp;🎊🎊 One paper was accepted by **NeurIPS 2026**. Congratulations!
 - *2026.05*: &nbsp;🎊🎊 One paper was accepted by **KDD 2026** and selected as **oral** presentation. Congratulations!
